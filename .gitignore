@@ -1,0 +1,18 @@
+# .gitignore for Simple Web Video Player
+
+# Ignore video files (optional, if you don't want to publish sample videos)
+videos/*
+
+# Ignore OS and IDE files
+.DS_Store
+Thumbs.db
+*.log
+
+# Ignore PHP cache
+*.php~
+
+# Ignore node_modules if you add JS tooling
+node_modules/
+
+# Ignore vendor if you add Composer
+/vendor/
